@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08111f">
-  <meta name="description" content="Agradecimiento a quienes participaron en las pruebas de Islas del Vacío hasta la versión V87.">
-  <title>Islas del Vacío — Gracias por jugar</title>
+  <meta name="description" content="Qué es Islas del Vacío, qué puedes hacer y cómo ser tester.">
+  <title>Islas del Vacío — Bienvenido, tester</title>
   <style>
     :root { color-scheme: dark; --bg:#07101d; --panel:rgba(13,27,46,.82); --line:rgba(126,190,255,.2); --cyan:#73e4ff; --muted:#a9bbd0; --white:#f4f8ff; }
     * { box-sizing:border-box }
@@ -32,6 +32,11 @@
     h2 { font-size:1.05rem; margin:0 0 10px; }
     p { margin:9px 0; color:#d5e0ee; }
     .legal { color:var(--muted); font-size:.9rem; }
+    ul { margin:0; padding-left:20px; color:#d5e0ee } li { margin:7px 0 }
+    .scroll { overflow-x:auto } table { border-collapse:collapse; width:100%; font-size:.92rem; color:#d5e0ee }
+    th,td { text-align:left; vertical-align:top; padding:9px 8px; border-bottom:1px solid var(--line) }
+    ol { margin:0; padding-left:20px; color:#d5e0ee }
+    .key { display:inline-block; padding:0 8px; border:2px solid #3c6ea8; border-radius:9px; background:#14243c; color:#fff; font-size:.86em; white-space:nowrap }
     a { color:var(--cyan); text-decoration:none; border-bottom:1px solid #73e4ff66; }
     a:hover { color:#fff; border-color:#fff; }
     .button { display:inline-block; margin-top:18px; padding:12px 18px; border:1px solid #73e4ff66; border-radius:999px; background:linear-gradient(100deg,#164d70,#263d72); color:#fff; font-weight:700; }
@@ -42,20 +47,100 @@
 <body>
   <main>
     <article class="card">
-      <div class="eyebrow">Islas del Vacío · Comunicado oficial</div>
-      <h1>Gracias por haber viajado<br>hasta aquí.</h1>
-      <p class="subtitle"></p>
-
-      <div class="thanks">
-        <strong>Gracias por haber jugado hasta la V87 de prueba.</strong><br>
-        Cada partida, reporte, sugerencia y minuto dedicado ayudó a construir este proyecto. ¡Gracias infinitas por acompañarme en esta etapa!
-      </div>
-
-      <p>La versión antigua del juego queda cerrada como etapa de pruebas. El desarrollo y las próximas actualizaciones continuarán en los canales oficiales del proyecto.</p>
+      <div class="eyebrow">Islas del Vacío · Versión de prueba</div>
+      <h1>Un universo de islas<br>por explorar.</h1>
+      <p class="subtitle">Pilota tu nave, baja a los planetas y construye tu lugar en el vacío.</p>
 
       <div class="section">
-        <h2>¿Quieres seguir probando las próximas versiones?</h2>
-        <p>Si deseas participar como tester en futuras actualizaciones de <strong>Islas del Vacío</strong>, o compartir comentarios sobre el proyecto, comunícate directamente con su creador.</p>
+        <h2>¿De qué va el juego?</h2>
+        <p><strong>Islas del Vacío</strong> es un juego de exploración espacial en 3D que se juega en el navegador, en computador o celular. Vuelas entre planetas, entras en ellos directamente desde el espacio, consigues recursos y mejoras tu forma de viajar.</p>
+      </div>
+
+      <div class="section">
+        <h2>¿Qué puedes hacer como jugador?</h2>
+        <ul>
+          <li><strong>Pilotar:</strong> elegir entre varias naves, con turbo, despegue, aterrizaje y vista de cabina o cámara libre.</li>
+          <li><strong>Explorar:</strong> viajar a distintos planetas y orientarte con el radar y el mapa.</li>
+          <li><strong>Recolectar:</strong> minar recursos desde la nave o a pie y vender lo que lleves en la bodega.</li>
+          <li><strong>Progresar:</strong> cumplir misiones, ganar coins y mejorar tu nave en el taller.</li>
+          <li><strong>Construir:</strong> levantar tus propias bases y guardar recursos en ellas.</li>
+          <li><strong>Combatir:</strong> enfrentar enemigos y esquivar los peligros del camino.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Clases de naves</h2>
+        <div class="scroll"><table><tr><th>Clase</th><th>Nave</th><th>Para qué sirve</th></tr><tr><td>Diminuta</td><th scope="row">Bote</th><td>Exploradora muy ágil. Sin armas ni minería.</td></tr><tr><td>Ligera</td><th scope="row">Colibrí</th><td>Hipersónica para viajes rápidos, armas ligeras y casco frágil.</td></tr><tr><td>Ligera</td><th scope="row">Manta</th><td>Bombardero rápido y estable con torpedos.</td></tr><tr><td>Media</td><th scope="row">Crab MK-V</th><td>Multipropósito: mina, recolecta con pinzas y tiene cañones y blaster.</td></tr><tr><td>Media</td><th scope="row">Tejón</th><td>Recolector minero con taladro potente. Sin armas.</td></tr><tr><td>Pesada</td><th scope="row">Mamut</th><td>Recolector con más bodega y resistencia. Lenta y sin armas.</td></tr><tr><td>Galeón</td><th scope="row">Corsario</th><td>Nave pirata lenta, muy dura, con gran bodega y armas pesadas.</td></tr><tr><td>Juggernaut</td><th scope="row">Juggernaut</th><td>Artillería pesada de gran daño. Sin minería.</td></tr><tr><td>Capital</td><th scope="row">Crucero Égida</th><td>La más resistente, con blasters pesados y hangar (N lanza una nave pequeña).</td></tr></table></div>
+      </div>
+
+      <div class="section">
+        <h2>El lobby</h2>
+        <p>Es la pantalla de entrada. Allí eliges tu avatar y pulsas <span class="key">Jugar</span> (o <span class="key">Continuar</span> si ya tienes una partida abierta). También encuentras <span class="key">Ajustes</span>, <span class="key">Desarrollador</span> y <span class="key">Salir</span>.</p>
+      </div>
+
+      <div class="section">
+        <h2>El menú del juego</h2>
+        <p><span class="key">Ajustes</span> abre las opciones del juego y <span class="key">Lobby</span> guarda la partida y te devuelve a la entrada. En celular, abre el menú con <span class="key">☰</span>.</p>
+        <p>En las bases y estaciones tienes <span class="key">📋 Misiones</span> y <span class="key">🔧 Taller</span>. La ayuda se cierra con <span class="key">✕</span>.</p>
+      </div>
+
+      <div class="section">
+        <h2>Cómo encender naves pequeñas y medianas</h2>
+        <p>Bote, Colibrí, Manta, Crab y Tejón:</p>
+        <ol>
+          <li>Pulsa <span class="key">⏻ Encender</span>.</li>
+          <li>Despega con <span class="key">L</span> (en celular, <span class="key">Aterrizar</span>) y acelera con <span class="key">W</span> o <span class="key">Acelerar</span>.</li>
+          <li>Para apagar, reduce la velocidad y pulsa <span class="key">⏻ Apagar</span>.</li>
+        </ol>
+      </div>
+
+      <div class="section">
+        <h2>Cómo encender naves grandes</h2>
+        <p>Mamut, Corsario, Juggernaut y Crucero Égida tienen además antigravedad y control del tren de aterrizaje:</p>
+        <ol>
+          <li>Pulsa <span class="key">⏻ Encender</span>.</li>
+          <li>Activa <span class="key">Antigravedad: no</span> hasta que cambie a <span class="key">Antigravedad: sí</span>; la nave flotará.</li>
+          <li>Despega y acelera. Estando en tierra puedes usar <span class="key">Recoger tren</span> y <span class="key">Bajar tren</span>.</li>
+        </ol>
+      </div>
+
+      <div class="section">
+        <h2>Mejoras de las naves</h2>
+        <p>Se compran en el <span class="key">🔧 Taller</span> de una base o estación y quedan guardadas en la nave que estés usando. Casi todas tienen 3 niveles: cuestan 150, 300 y 450 coins, más 5, 10 y 15 recursos. El motor se paga solo con coins.</p>
+        <div class="scroll"><table><tr><th>Mejora</th><th>Qué hace</th><th>Naves</th></tr><tr><th scope="row">Bodega</th><td>+30 de capacidad por nivel</td><td>Crab, Tejón y Mamut</td></tr><tr><th scope="row">Láser</th><td>+25 % de minado por nivel</td><td>Crab, Tejón y Mamut</td></tr><tr><th scope="row">Escudo</th><td>−12 % de daño por nivel</td><td>Todas</td></tr><tr><th scope="row">Recarga del salto</th><td>El salto se recarga más rápido</td><td>Todas</td></tr><tr><th scope="row">Cadencia de armas</th><td>Disparas más seguido</td><td>Naves armadas</td></tr><tr><th scope="row">Torretas automáticas</th><td>Disparan solas a los enemigos</td><td>Juggernaut, Corsario y Crucero Égida</td></tr><tr><th scope="row">Blindaje antirradiación</th><td>Evita el daño por radiación del abismo (un solo nivel)</td><td>Todas</td></tr><tr><th scope="row">Motor</th><td>Mejora el motor de la nave</td><td>Todas</td></tr></table></div>
+      </div>
+
+      <div class="section">
+        <h2>Misiones: cómo aceptarlas y completarlas</h2>
+        <ol>
+          <li>Ve a una base o estación y abre <span class="key">📋 Misiones</span>.</li>
+          <li>Elige una de las tres ofertas. Cada una indica cuánto mineral pide, en qué planeta está y cuánto paga. Al pulsarla queda aceptada.</li>
+          <li>Viaja a ese planeta y mina el mineral pedido con una nave minera o a pie.</li>
+          <li>Regresa <strong>a la misma base o estación donde aceptaste la misión</strong>.</li>
+          <li>Con la cantidad completa en la bodega, pulsa <span class="key">Entregar</span> y recibes el pago.</li>
+        </ol>
+        <p>Solo puedes tener una misión a la vez. Puedes dejarla con <span class="key">Abandonar misión</span>. Las ofertas cambian cada 10 minutos. No vendas la bodega antes de entregar.</p>
+      </div>
+
+      <div class="section">
+        <h2>Ajustes</h2>
+        <p class="thanks"><strong>El juego inicia por defecto con gráficos en Alto.</strong><br>Si va lento o tu equipo se calienta, entra a <span class="key">Ajustes</span> → Gráficos → Calidad y elige Medio o Bajo. El juego recordará tu elección.</p>
+        <div class="scroll"><table><tr><th>Apartado</th><th>Qué puedes cambiar</th></tr><tr><th scope="row">Gráficos</th><td>Calidad: Bajo, Medio, Alto (por defecto) o Ultra</td></tr><tr><th scope="row">Sonido</th><td>Juego, Naves, Interfaz, Música o todo el sonido</td></tr><tr><th scope="row">Controles</th><td>Mando con joystick o botones (cuando está disponible)</td></tr><tr><th scope="row">Juego</th><td>Enemigos, auto apuntado y clima</td></tr><tr><th scope="row">Partida</th><td>Guardar la partida</td></tr><tr><th scope="row">Eliminar datos</th><td>Botón rojo: borra todo tu progreso tras confirmar. No se puede deshacer</td></tr></table></div>
+      </div>
+
+      <div class="section">
+        <h2>¿Hacia dónde va?</h2>
+        <p>El objetivo es un mundo cada vez más vivo: un vuelo con mejor sensación, minería más variada, contratos, peligros propios de cada planeta, agua, nubes, ciclo de día y noche y naves con cabinas más detalladas. Son metas en desarrollo y pueden cambiar.</p>
+      </div>
+
+      <div class="thanks">
+        <strong>¡Bienvenido a bordo, tester!</strong><br>
+        Si estás leyendo esto, ya haces parte de la historia de este proyecto. Prueba, rompe cosas y cuéntame qué mejorarías. ¡Buen viaje! 🚀
+      </div>
+
+      <div class="section">
+        <h2>Contacto</h2>
+        <p>Envía tus reportes, ideas y comentarios directamente al creador.</p>
         <a class="button" href="https://github.com/juancast24" target="_blank" rel="noopener noreferrer">Contactar al creador en GitHub ↗</a>
       </div>
 
@@ -63,17 +148,13 @@
         <h2>Aviso de derechos de autor y uso del proyecto</h2>
         <p><strong>Islas del Vacío</strong>, su código, diseño, recursos gráficos, documentación y demás materiales originales están protegidos por las normas aplicables de derecho de autor, en la medida en que sean obras originales y de titularidad de su respectivo autor.</p>
         <p>Queda prohibida la reproducción, distribución, publicación, adaptación, comunicación pública o divulgación de materiales protegidos del proyecto sin autorización previa y expresa del titular de los derechos, salvo los usos permitidos por la ley. No se autoriza retirar créditos, atribuirse la autoría ni redistribuir copias o modificaciones como propias.</p>
+        <p><strong>Divulgación:</strong> esta versión de prueba es confidencial. No compartas el enlace, capturas ni videos sin permiso del autor.</p>
         <p class="legal">Este aviso se fundamenta, entre otras normas aplicables en Colombia, en la Decisión Andina 351 de 1993; la Ley 23 de 1982; la Ley 44 de 1993; la Ley 1915 de 2018; y los artículos 270, 271 y 272 del Código Penal (Ley 599 de 2000), según sus modificaciones y el alcance que corresponda a cada conducta.</p>
         <p class="legal">La responsabilidad y las consecuencias legales dependen de los hechos concretos y de los requisitos previstos en la ley. Este aviso no crea sanciones por sí mismo ni reemplaza una evaluación jurídica.</p>
-      </div>
-
-      <div class="section">
-        <h2>Un último mensaje</h2>
-        <p>Este proyecto existe gracias a quienes se tomaron el tiempo de explorarlo, probarlo y señalar qué podía mejorar. Me llevo cada aporte con muchísimo agradecimiento.</p>
-        <p class="sig">Nos vemos en las próximas versiones. 🚀</p>
       </div>
     </article>
     <footer>© Islas del Vacío · Proyecto en desarrollo · Todos los derechos reservados sobre los materiales originales, según corresponda.</footer>
   </main>
 </body>
 </html>
+ 
